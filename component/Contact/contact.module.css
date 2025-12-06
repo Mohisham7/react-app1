@@ -1,0 +1,26 @@
+.hero {
+  min-height: 100vh;
+
+  text-align: center;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background: #2c3e50;
+  border-radius: 2px;
+}
+.bg {
+  color: #2c3e50;
+}
+.pt {
+  padding-top: 130px;
+}
+.f {
+  box-shadow: none !important;
+  border-color: #ced4da !important;
+}
+.bgBut {
+  background-color: #1abc9c !important;
+  margin-right: 540px !important;
+}

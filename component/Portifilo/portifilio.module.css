@@ -1,0 +1,39 @@
+.hero {
+  min-height: 100vh;
+
+  text-align: center;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background: #2c3e50;
+  border-radius: 2px;
+}
+.bg {
+  color: #2c3e50;
+}
+.pt {
+  padding-top: 130px;
+}
+/* .heroImg {
+  width: 240px;
+  height: 240px;
+} */
+
+.portfolioItem {
+  cursor: pointer;
+}
+
+.portfolioItem .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 188, 156, 0);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.portfolioItem:hover .overlay {
+  background: rgba(26, 188, 156, 0.7);
+  opacity: 1;
+}

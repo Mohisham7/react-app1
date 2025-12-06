@@ -1,0 +1,13 @@
+.hero {
+  background-color: #1abc9c;
+  min-height: 100vh;
+
+  text-align: center;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background: white;
+  border-radius: 2px;
+}
